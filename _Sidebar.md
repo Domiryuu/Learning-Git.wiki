@@ -1,7 +1,3 @@
-
-***
 [[Home]]
-bla
-bla
-bla
-***
+[[Home]]
+[[Home]]
